@@ -1,16 +1,55 @@
-# React + Vite
+# 🚀 PrepDash – Frontend Interview Preparation App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+PrepDash is a structured frontend interview preparation platform designed to help developers revise and master key concepts through active recall.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+* 📚 140+ curated frontend questions
+* 🧠 Active recall learning system
+* 📊 Progress tracking (Mastered questions)
+* 🔍 Search functionality
+* ⭐ Most asked questions highlight
+* 📱 Fully responsive design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js
+* Tailwind CSS
+* JavaScript (ES6+)
+
+---
+
+## 📂 Modules
+
+* HTML (25 Questions)
+* CSS (25 Questions)
+* JavaScript (30 Questions)
+* React (30 Questions)
+* Browser APIs (15 Questions)
+* HR Questions (15 Questions)
+
+---
+
+## 🎯 Goal
+
+To provide a clean and effective way to revise frontend concepts quickly before interviews.
+
+---
+
+## 🚀 Future Improvements
+
+* Bookmark system
+* Quick revision mode
+* Difficulty filters
+* Dark mode
+
+---
+
+## 👨‍💻 Author
+
+Your Name
+Nethaji K
