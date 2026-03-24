@@ -1,0 +1,944 @@
+[
+  {
+    "id": "html",
+    "title": "HTML",
+    "icon": "Html5",
+    "questions": [
+      {
+        "id": "h1",
+        "question": "What is Semantic HTML?",
+        "answer": "Semantic HTML uses meaningful tags like <header>, <article>, <section> to describe content clearly. It improves SEO, accessibility, and code readability."
+      },
+      {
+        "id": "h2",
+        "question": "Difference between id and class",
+        "answer": "id is unique (used once per page) and identifies a specific element. class can be reused multiple times across a group of elements."
+      },
+      {
+        "id": "h3",
+        "question": "Block vs Inline Elements",
+        "answer": "Block elements (<div>, <p>) take full width and start on a new line. Inline elements (<span>, <a>) take only content width and do not start on a new line."
+      },
+      {
+        "id": "h4",
+        "question": "What are Meta Tags?",
+        "answer": "Meta tags provide information about the webpage (not visible on UI). They are used for SEO, charset declaration, and responsiveness (viewport)."
+      },
+      {
+        "id": "h5",
+        "question": "What is DOCTYPE?",
+        "answer": "<!DOCTYPE html> tells the browser this is an HTML5 document, ensuring proper rendering in standards mode."
+      },
+      {
+        "id": "h6",
+        "question": "GET vs POST",
+        "answer": "GET appends data to the URL, is less secure, and used for fetching. POST sends data in the request body, is more secure, and used for sending/updating data."
+      },
+      {
+        "id": "h7",
+        "question": "What is Form Validation?",
+        "answer": "It ensures user input is correct before submission. It can be HTML-based (e.g., 'required', 'type=\"email\"') or JavaScript-based for custom logic."
+      },
+      {
+        "id": "h8",
+        "question": "Input Types in HTML5",
+        "answer": "HTML5 provides types like text, email, password, date, and number. These improve UX with specialized keyboards and built-in validation."
+      },
+      {
+        "id": "h9",
+        "question": "What is ARIA?",
+        "answer": "ARIA (Accessible Rich Internet Applications) is a set of attributes that improve accessibility for screen readers (e.g., aria-label=\"Close\")."
+      },
+      {
+        "id": "h10",
+        "question": "Why Accessibility Matters?",
+        "answer": "It makes websites usable for users with disabilities, improves SEO, and enhances overall usability for everyone."
+      },
+      {
+        "id": "h11",
+        "question": "What is HTML?",
+        "answer": "HTML is the standard markup language used to structure web pages.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "h12",
+        "question": "What are HTML attributes?",
+        "answer": "Attributes provide additional information about elements (e.g., href, src).",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "h13",
+        "question": "What is iframe?",
+        "answer": "Used to embed another webpage inside the current page.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "h14",
+        "question": "Difference between HTML and HTML5",
+        "answer": "HTML5 includes new semantic tags, multimedia support, and APIs.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "h15",
+        "question": "What is canvas?",
+        "answer": "Canvas is used to draw graphics using JavaScript.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "h16",
+        "question": "What is SVG?",
+        "answer": "SVG is vector-based graphics defined using XML.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "h17",
+        "question": "What is alt attribute?",
+        "answer": "Provides alternative text for images, improving accessibility and SEO.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "h18",
+        "question": "What is favicon?",
+        "answer": "Small icon shown in browser tab.",
+        "difficulty": "Easy",
+        "mostAsked": false
+      },
+      {
+        "id": "h19",
+        "question": "What is data-* attribute?",
+        "answer": "Custom attributes used to store extra data in HTML elements.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "h20",
+        "question": "What is progressive enhancement?",
+        "answer": "Building basic functionality first, then adding advanced features.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "h21",
+        "question": "What is graceful degradation?",
+        "answer": "Building advanced features first, ensuring it works on older browsers.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "h22",
+        "question": "What is DOM?",
+        "answer": "Document Object Model represents HTML as a tree structure.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "h23",
+        "question": "What is hyperlink?",
+        "answer": "A link that navigates from one page to another using <a> tag.",
+        "difficulty": "Easy",
+        "mostAsked": false
+      },
+      {
+        "id": "h24",
+        "question": "What is table in HTML?",
+        "answer": "Used to display tabular data using <table>, <tr>, <td>.",
+        "difficulty": "Easy",
+        "mostAsked": false
+      },
+      {
+        "id": "h25",
+        "question": "What is local vs global attributes?",
+        "answer": "Global attributes apply to all elements (id, class), local apply to specific tags.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      }
+    ]
+  },
+  {
+    "id": "css",
+    "title": "CSS",
+    "icon": "Css3",
+    "questions": [
+      {
+        "id": "c1",
+        "question": "What is CSS Specificity?",
+        "answer": "Specificity decides which CSS rule is applied when multiple rules target the same element. Priority: Inline > ID > Class > Element."
+      },
+      {
+        "id": "c2",
+        "question": "Margin vs Padding",
+        "answer": "Margin is the space outside an element (separation between elements). Padding is the space inside an element (between content and border)."
+      },
+      {
+        "id": "c3",
+        "question": "display: none vs visibility: hidden",
+        "answer": "display: none removes the element from the layout entirely. visibility: hidden hides the element but it still occupies its space in the layout."
+      },
+      {
+        "id": "c4",
+        "question": "Flexbox vs Grid",
+        "answer": "Flexbox is for 1D layouts (row OR column), ideal for alignment. Grid is for 2D layouts (row AND column), ideal for complex page structures."
+      },
+      {
+        "id": "c5",
+        "question": "What is z-index?",
+        "answer": "Controls the stacking order of elements. A higher z-index appears on top of elements with lower values (works on positioned elements)."
+      },
+      {
+        "id": "c6",
+        "question": "Position Types",
+        "answer": "static (default), relative (offset from itself), absolute (offset from nearest positioned parent), fixed (fixed to viewport), sticky (hybrid scroll/fixed)."
+      },
+      {
+        "id": "c7",
+        "question": "What is Media Query?",
+        "answer": "Used to apply styles based on device characteristics (like max-width) to make websites responsive."
+      },
+      {
+        "id": "c8",
+        "question": "Mobile-first vs Desktop-first",
+        "answer": "Mobile-first means designing for small screens first and scaling up (best practice). Desktop-first means designing for large screens and scaling down."
+      },
+      {
+        "id": "c9",
+        "question": "What is Box Model?",
+        "answer": "The CSS box model defines how elements are rendered: Content + Padding + Border + Margin."
+      },
+      {
+        "id": "c10",
+        "question": "What is overflow?",
+        "answer": "Controls how content is handled when it exceeds its container's dimensions. Values: hidden, scroll, auto, visible."
+      },
+      {
+        "id": "c11",
+        "question": "What is display property?",
+        "answer": "Defines how elements are displayed (block, inline, inline-block, none).",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "c12",
+        "question": "What is inline vs inline-block?",
+        "answer": "Inline doesn't allow width/height. Inline-block allows width/height but stays inline.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "c13",
+        "question": "What is float?",
+        "answer": "Used to position elements left or right, but largely replaced by Flexbox and Grid.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "c14",
+        "question": "What is clear?",
+        "answer": "Specifies which sides floating elements are not allowed to float.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "c15",
+        "question": "What is overflow?",
+        "answer": "Controls content overflow. Values: hidden, scroll, auto, visible.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "c16",
+        "question": "What is opacity?",
+        "answer": "Controls transparency of an element (0 to 1).",
+        "difficulty": "Easy",
+        "mostAsked": false
+      },
+      {
+        "id": "c17",
+        "question": "What is pseudo-class?",
+        "answer": "Defines special states of elements (e.g., :hover, :focus).",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "c18",
+        "question": "What is pseudo-element?",
+        "answer": "Styles specific parts of elements (::before, ::after).",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "c19",
+        "question": "What is rem vs em?",
+        "answer": "em is relative to parent font size. rem is relative to root (html).",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "c20",
+        "question": "What is viewport?",
+        "answer": "Visible area of a webpage on a device.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "c21",
+        "question": "What is flex-grow?",
+        "answer": "Defines how much a flex item should grow relative to others.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "c22",
+        "question": "What is flex-wrap?",
+        "answer": "Controls whether flex items wrap to next line.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "c23",
+        "question": "What is grid-template-columns?",
+        "answer": "Defines number and size of columns in CSS Grid.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "c24",
+        "question": "What is object-fit?",
+        "answer": "Controls how images fit inside containers (cover, contain).",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "c25",
+        "question": "What is transition?",
+        "answer": "Adds smooth animation between CSS changes.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      }
+    ]
+  },
+  {
+    "id": "javascript",
+    "title": "JavaScript (ES6+)",
+    "icon": "Javascript",
+    "questions": [
+      {
+        "id": "j1",
+        "question": "What is Hoisting?",
+        "answer": "JavaScript's behavior of moving variable/function declarations to the top of their scope. var is hoisted as undefined; let/const are in the temporal dead zone."
+      },
+      {
+        "id": "j2",
+        "question": "var vs let vs const",
+        "answer": "var is function-scoped and can be redeclared. let is block-scoped and can be reassigned. const is block-scoped and cannot be reassigned."
+      },
+      {
+        "id": "j3",
+        "question": "Data Types in JavaScript",
+        "answer": "Primitives: string, number, boolean, null, undefined, symbol, bigint. Non-primitives: object, array, function."
+      },
+      {
+        "id": "j4",
+        "question": "What is Closure?",
+        "answer": "A function that remembers variables from its outer scope even after the outer function has finished executing."
+      },
+      {
+        "id": "j5",
+        "question": "What is Event Loop?",
+        "answer": "The mechanism that handles asynchronous operations by moving tasks from the Callback Queue to the Call Stack when it's empty."
+      },
+      {
+        "id": "j6",
+        "question": "Callbacks vs Promises vs Async/Await",
+        "answer": "Callbacks: functions passed as arguments. Promises: objects for cleaner async handling (.then). Async/Await: syntactic sugar for promises, providing better readability."
+      },
+      {
+        "id": "j7",
+        "question": "map vs filter vs reduce",
+        "answer": "map transforms every element; filter returns elements that pass a condition; reduce accumulates the array into a single value."
+      },
+      {
+        "id": "j8",
+        "question": "Shallow Copy vs Deep Copy",
+        "answer": "Shallow copy copies references for nested objects. Deep copy creates a full, independent copy of the entire object structure."
+      },
+      {
+        "id": "j9",
+        "question": "What is 'this' keyword?",
+        "answer": "Refers to the object that is currently executing the code. Its value depends on how the function was called (binding context)."
+      },
+      {
+        "id": "j10",
+        "question": "What is Event Delegation?",
+        "answer": "Attaching a single event listener to a parent element to handle events on its children, improving performance and supporting dynamic elements."
+      },
+      {
+        "id": "j11",
+        "question": "What is scope?",
+        "answer": "Scope determines where variables are accessible (global, function, block).",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "j12",
+        "question": "What is temporal dead zone?",
+        "answer": "The time between variable declaration and initialization where let/const cannot be accessed.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "j13",
+        "question": "What is strict mode?",
+        "answer": "'use strict' enforces stricter parsing and error handling in JavaScript.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "j14",
+        "question": "What is NaN?",
+        "answer": "NaN stands for Not-a-Number and represents invalid numeric results.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "j15",
+        "question": "Difference between == and ===",
+        "answer": "== compares values with type conversion. === compares value and type strictly.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "j16",
+        "question": "What is IIFE?",
+        "answer": "Immediately Invoked Function Expression runs immediately after definition.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "j17",
+        "question": "What is destructuring?",
+        "answer": "Extract values from arrays/objects into variables.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "j18",
+        "question": "Spread vs Rest operator",
+        "answer": "Spread expands elements. Rest collects elements into an array.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "j19",
+        "question": "What is JSON?",
+        "answer": "JSON is a format for storing and exchanging data (key-value pairs).",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "j20",
+        "question": "What is local vs global scope?",
+        "answer": "Local scope is inside functions/blocks. Global scope is accessible everywhere.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "j21",
+        "question": "What is event delegation?",
+        "answer": "Attaching a single event listener to parent instead of multiple children.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "j22",
+        "question": "What is debounce?",
+        "answer": "Delays execution until user stops triggering events.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "j23",
+        "question": "What is throttle?",
+        "answer": "Limits function execution to once per interval.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "j24",
+        "question": "What is promise chaining?",
+        "answer": "Using multiple .then() calls to handle sequential async operations.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "j25",
+        "question": "What is error handling?",
+        "answer": "Using try...catch to handle runtime errors.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "j26",
+        "question": "What is setTimeout?",
+        "answer": "Executes code after a delay.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "j27",
+        "question": "What is setInterval?",
+        "answer": "Executes code repeatedly at intervals.",
+        "difficulty": "Easy",
+        "mostAsked": false
+      },
+      {
+        "id": "j28",
+        "question": "What is DOM manipulation?",
+        "answer": "Using JS to change HTML elements dynamically.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "j29",
+        "question": "What is async function?",
+        "answer": "Function that returns a promise and uses await inside.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "j30",
+        "question": "What is memory leak?",
+        "answer": "When unused memory is not released, causing performance issues.",
+        "difficulty": "Hard",
+        "mostAsked": false
+      }
+    ]
+  },
+  {
+    "id": "react",
+    "title": "React",
+    "icon": "React",
+    "questions": [
+      {
+        "id": "r1",
+        "question": "What are Components?",
+        "answer": "Reusable building blocks of UI. Modern React uses Functional components, while older codebases use Class components."
+      },
+      {
+        "id": "r2",
+        "question": "Props vs State",
+        "answer": "Props are data passed from parent (read-only). State is internal data managed within the component (mutable via updater functions)."
+      },
+      {
+        "id": "r3",
+        "question": "What are Hooks?",
+        "answer": "Functions (like useState, useEffect) that allow functional components to use state and other React features without writing a class."
+      },
+      {
+        "id": "r4",
+        "question": "useState",
+        "answer": "A hook used to manage state in functional components. Syntax: const [state, setState] = useState(initialValue)."
+      },
+      {
+        "id": "r5",
+        "question": "useEffect",
+        "answer": "A hook for handling side effects (API calls, subscriptions). It runs after rendering and can be controlled via a dependency array."
+      },
+      {
+        "id": "r6",
+        "question": "useRef",
+        "answer": "Used to persist values between renders without triggering a re-render, commonly used to access DOM elements directly."
+      },
+      {
+        "id": "r7",
+        "question": "useContext",
+        "answer": "Provides a way to share data (like themes or auth status) across the component tree without prop drilling."
+      },
+      {
+        "id": "r8",
+        "question": "What is Virtual DOM?",
+        "answer": "A lightweight copy of the real DOM. React uses it to optimize updates by calculating differences (diffing) before making changes to the actual DOM."
+      },
+      {
+        "id": "r9",
+        "question": "Why Keys are Important?",
+        "answer": "Keys help React identify which items in a list have changed, been added, or removed, preventing unnecessary re-renders."
+      },
+      {
+        "id": "r10",
+        "question": "Controlled vs Uncontrolled Components",
+        "answer": "Controlled: React state handles the input value. Uncontrolled: The DOM itself handles the input value (accessed via refs)."
+      },
+      {
+        "id": "r11",
+        "question": "What is JSX?",
+        "answer": "JSX is a syntax that looks like HTML but is used in JavaScript to describe UI.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "r12",
+        "question": "What is controlled component?",
+        "answer": "An input element controlled by React state.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "r13",
+        "question": "What is uncontrolled component?",
+        "answer": "An input managed by DOM using refs instead of state.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "r14",
+        "question": "What is prop drilling?",
+        "answer": "Passing data through multiple components unnecessarily.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "r15",
+        "question": "What is React Fragment?",
+        "answer": "Used to group elements without adding extra DOM nodes.",
+        "difficulty": "Easy",
+        "mostAsked": false
+      },
+      {
+        "id": "r16",
+        "question": "What is lifting state up?",
+        "answer": "Moving state to a common parent to share between components.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "r17",
+        "question": "What is conditional rendering?",
+        "answer": "Rendering UI based on conditions using if or ternary operators.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "r18",
+        "question": "What is React Router?",
+        "answer": "Library used for navigation in React apps.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "r19",
+        "question": "What is useMemo?",
+        "answer": "Optimizes performance by memoizing expensive calculations.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "r20",
+        "question": "What is useCallback?",
+        "answer": "Memoizes functions to prevent unnecessary re-renders.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "r21",
+        "question": "What is React lifecycle?",
+        "answer": "Phases: Mounting, Updating, Unmounting.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "r22",
+        "question": "What is reconciliation?",
+        "answer": "Process of comparing Virtual DOM with real DOM and updating efficiently.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "r23",
+        "question": "What is lazy loading?",
+        "answer": "Loading components only when needed using React.lazy.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "r24",
+        "question": "What is context API?",
+        "answer": "Provides global state management without prop drilling.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "r25",
+        "question": "What is key prop?",
+        "answer": "Unique identifier for elements in lists.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "r26",
+        "question": "What is strict mode?",
+        "answer": "Helps identify potential problems in React app.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "r27",
+        "question": "What is higher-order component?",
+        "answer": "A function that takes a component and returns a new component.",
+        "difficulty": "Hard",
+        "mostAsked": false
+      },
+      {
+        "id": "r28",
+        "question": "What is render props?",
+        "answer": "A pattern where a component shares code via a function prop.",
+        "difficulty": "Hard",
+        "mostAsked": false
+      },
+      {
+        "id": "r29",
+        "question": "What is error boundary?",
+        "answer": "Catches JavaScript errors in components and displays fallback UI.",
+        "difficulty": "Hard",
+        "mostAsked": true
+      },
+      {
+        "id": "r30",
+        "question": "What is memo?",
+        "answer": "React.memo prevents re-rendering if props don't change.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      }
+    ]
+  },
+  {
+    "id": "browser",
+    "title": "Browser / Web APIs",
+    "icon": "Globe",
+    "questions": [
+      {
+        "id": "b1",
+        "question": "What is LocalStorage?",
+        "answer": "Stores data in the browser with no expiration time. Data persists even after closing the browser.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "b2",
+        "question": "What is SessionStorage?",
+        "answer": "Stores data only for a single session and is cleared when the tab is closed.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "b3",
+        "question": "LocalStorage vs SessionStorage",
+        "answer": "LocalStorage persists after closing browser. SessionStorage clears when tab closes.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "b4",
+        "question": "What is Fetch API?",
+        "answer": "Used to make HTTP requests and returns a Promise for handling async operations.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "b5",
+        "question": "What is CORS?",
+        "answer": "A security mechanism that controls cross-origin HTTP requests.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "b6",
+        "question": "What is Event Bubbling?",
+        "answer": "Event propagation from child to parent elements.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "b7",
+        "question": "What is Event Capturing?",
+        "answer": "Event propagation from parent to child elements.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "b8",
+        "question": "What is Event Delegation?",
+        "answer": "Handling events at a parent level instead of individual children.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "b9",
+        "question": "What is Debounce?",
+        "answer": "Delays function execution until user stops triggering events.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "b10",
+        "question": "What is Throttle?",
+        "answer": "Limits function execution to once per interval.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "b11",
+        "question": "What is DOM?",
+        "answer": "Document Object Model represents HTML as a tree structure for manipulation.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "b12",
+        "question": "What is BOM?",
+        "answer": "Browser Object Model provides access to browser features like window and navigator.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "b13",
+        "question": "What is Geolocation API?",
+        "answer": "Allows access to user's location with permission.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "b14",
+        "question": "What is setTimeout?",
+        "answer": "Executes code after a delay.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "b15",
+        "question": "What is setInterval?",
+        "answer": "Executes code repeatedly at intervals.",
+        "difficulty": "Easy",
+        "mostAsked": false
+      }
+    ]
+  },
+  {
+    "id": "hr",
+    "title": "HR Questions",
+    "icon": "Users",
+    "questions": [
+      {
+        "id": "hr1",
+        "question": "Tell me about yourself",
+        "answer": "I am a frontend developer skilled in HTML, CSS, JavaScript, and React. I have built responsive projects like a portfolio and weather app, and I enjoy creating user-friendly interfaces.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "hr2",
+        "question": "What are your strengths?",
+        "answer": "Quick learning, problem-solving, and strong frontend fundamentals.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "hr3",
+        "question": "What are your weaknesses?",
+        "answer": "I sometimes focus too much on details, but I am improving my time management.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "hr4",
+        "question": "Why should we hire you?",
+        "answer": "I have strong fundamentals, project experience, and the ability to learn quickly and contribute effectively.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "hr5",
+        "question": "Why do you want this job?",
+        "answer": "I want to apply my skills in a real-world environment and grow professionally.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "hr6",
+        "question": "Explain your project",
+        "answer": "I explain using Problem → Solution → Tech → Features, focusing on my contribution.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "hr7",
+        "question": "Challenges you faced",
+        "answer": "I faced issues in responsiveness and API integration, solved through debugging and research.",
+        "difficulty": "Medium",
+        "mostAsked": true
+      },
+      {
+        "id": "hr8",
+        "question": "Where do you see yourself in 5 years?",
+        "answer": "As a skilled developer working on impactful and scalable applications.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "hr9",
+        "question": "Are you a team player?",
+        "answer": "Yes, I enjoy collaborating, sharing ideas, and learning from team members.",
+        "difficulty": "Easy",
+        "mostAsked": false
+      },
+      {
+        "id": "hr10",
+        "question": "How do you handle pressure?",
+        "answer": "I stay calm, break tasks into smaller steps, and focus on solving one problem at a time.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      },
+      {
+        "id": "hr11",
+        "question": "What motivates you?",
+        "answer": "Learning new technologies and solving real-world problems.",
+        "difficulty": "Easy",
+        "mostAsked": false
+      },
+      {
+        "id": "hr12",
+        "question": "Do you have any questions for us?",
+        "answer": "Yes, I ask about team structure, growth opportunities, and project types.",
+        "difficulty": "Easy",
+        "mostAsked": true
+      },
+      {
+        "id": "hr13",
+        "question": "What are your goals?",
+        "answer": "Short-term: improve skills. Long-term: become a senior developer.",
+        "difficulty": "Easy",
+        "mostAsked": false
+      },
+      {
+        "id": "hr14",
+        "question": "How do you learn new skills?",
+        "answer": "Through documentation, practice, and building projects.",
+        "difficulty": "Easy",
+        "mostAsked": false
+      },
+      {
+        "id": "hr15",
+        "question": "What is your biggest achievement?",
+        "answer": "Building real-world projects and improving my frontend skills.",
+        "difficulty": "Medium",
+        "mostAsked": false
+      }
+    ]
+  }
+]
